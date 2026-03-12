@@ -1,4 +1,59 @@
-/* You can add global styles to this file, and also import other style files */
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #0f0c29;
+  background: linear-gradient(to right, #24243e, #302b63, #0f0c29);
+  color: white;
+  min-height: 100vh;
+  font-family: 'Roboto', sans-serif;
+}
 
-html, body { height: 100%; }
-body { margin: 0; font-family: Roboto, "Helvetica Neue", sans-serif; }
+a {
+  color: white;
+  text-decoration: none;
+}
+
+h1 {
+  font-family: "Story Script", sans-serif !important; /* Aplicamos la nueva fuente */
+  text-align: center;
+  margin-top: 40px;
+  font-weight: 700;
+  font-size: 2.5rem;
+  letter-spacing: 4px;
+  
+  text-transform: uppercase;
+}
+
+.stat-badge {
+  background: rgba(105, 240, 174, 0.2);
+  color: #69f0ae;
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: bold;
+  margin-right: 10px;
+}
+
+.sinopsis-label {
+  color: #b388ff;
+  font-family: 'Orbitron', sans-serif;
+  font-size: 0.9rem;
+  margin-top: 20px;
+  font-weight: bold;
+}
+
+.sinopsis-text {
+  line-height: 1.6;
+  text-align: justify;
+  color: #e0e0e0;
+  font-size: 0.95rem;
+}
+
+.btn-cerrar {
+  background-color: #ff5252;
+  color: white !important; /* Rojo para cerrar */
+  font-family: 'Orbitron', sans-serif;
+  border-radius: 10px;
+  padding: 10px;
+  border: #ff5252;
+}

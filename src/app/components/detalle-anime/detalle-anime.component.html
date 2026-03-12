@@ -1,14 +1,23 @@
-<h2 mat-dialog-title>{{ data.title }}</h2>
-<mat-dialog-content>
-  <div style="display: flex; gap: 15px;">
-    <img [src]="data.images.jpg.image_url" style="width: 150px; border-radius: 8px;">
-    <div>
-      <p><strong>Puntaje:</strong> ⭐ {{ data.score }}</p>
-      <p><strong>Sinopsis:</strong></p>
-      <p style="font-size: 12px; text-align: justify;">{{ data.synopsis }}</p>
+<h2 mat-dialog-title>
+  <mat-icon style="vertical-align: middle; margin-right: 10px;">info</mat-icon>
+  {{ data.title }}
+</h2>
+
+<mat-dialog-content class="mat-typography">
+  <div class="modal-info">
+    <div class="stats-row">
+      <span class="stat-badge">⭐ Puntaje: {{ data.score }}</span>
+      <br><br>
+      <span class="stat-badge">🆔 ID: {{ data.mal_id }}</span>
     </div>
+    <br>
+    <p class="sinopsis-label">SINOPSIS:</p>
+    <p class="sinopsis-text">
+      {{ data.synopsis ? data.synopsis : 'No hay sinopsis disponible para este anime.' }}
+    </p>
   </div>
 </mat-dialog-content>
+
 <mat-dialog-actions align="end">
-  <button mat-button mat-dialog-close color="primary">Cerrar</button>
+  <button mat-button mat-dialog-close class="btn-cerrar">CERRAR</button>
 </mat-dialog-actions>
