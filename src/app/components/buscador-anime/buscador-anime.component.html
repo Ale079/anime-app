@@ -1,0 +1,27 @@
+<div class="main-container">
+  <mat-form-field appearance="fill" color="primary" class="full-width">
+    <mat-label>Busca un anime...</mat-label>
+    <input matInput [formControl]="searchControl">
+    <mat-icon matSuffix>search</mat-icon>
+  </mat-form-field>
+
+  <mat-paginator *ngIf="animes.length > 0"
+                 [length]="totalResults"
+                 [pageSize]="pageSize"
+                 (page)="cambiarPagina($event)"
+                 aria-label="Selecciona página">
+  </mat-paginator>
+
+  <div class="grid-container">
+    <mat-card class="anime-card" *ngFor="let anime of animes">
+      <img mat-card-image [src]="anime.images.jpg.image_url" [alt]="anime.title">
+      <mat-card-content>
+        <h3>{{ anime.title }}</h3>
+        <p>Puntaje: ⭐ {{ anime.score }}</p>
+      </mat-card-content>
+      <mat-card-actions>
+        <button mat-button color="accent" (click)="abrirModal(anime)">VER DETALLES</button>
+      </mat-card-actions>
+    </mat-card>
+  </div>
+</div>

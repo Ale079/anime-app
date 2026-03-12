@@ -1,0 +1,14 @@
+<h2 mat-dialog-title>{{ data.title }}</h2>
+<mat-dialog-content>
+  <div style="display: flex; gap: 15px;">
+    <img [src]="data.images.jpg.image_url" style="width: 150px; border-radius: 8px;">
+    <div>
+      <p><strong>Puntaje:</strong> ⭐ {{ data.score }}</p>
+      <p><strong>Sinopsis:</strong></p>
+      <p style="font-size: 12px; text-align: justify;">{{ data.synopsis }}</p>
+    </div>
+  </div>
+</mat-dialog-content>
+<mat-dialog-actions align="end">
+  <button mat-button mat-dialog-close color="primary">Cerrar</button>
+</mat-dialog-actions>

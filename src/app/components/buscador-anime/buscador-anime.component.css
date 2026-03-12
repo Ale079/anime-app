@@ -1,0 +1,25 @@
+.main-container {
+  padding: 20px;
+}
+
+.full-width {
+  width: 100%;
+}
+
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.anime-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.anime-card img {
+  height: 300px;
+  object-fit: cover;
+}
